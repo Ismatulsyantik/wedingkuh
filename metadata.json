@@ -1,0 +1,8 @@
+{
+  "name": "Weddikuh",
+  "description": "Your AI Wedding Planner — Plan Your Dream Wedding Without the Hassle. Mobile-first Indonesian wedding planner powered by Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
